@@ -101,7 +101,7 @@ porta real.
 ```bash
 npm test          # roda a suíte inteira com Vitest
 npm run test:watch
-npx tsc --noEmit  # checagem de tipos
+npx tsrs --noEmit  # checagem de tipos
 ```
 
 Cobertura por camada:
